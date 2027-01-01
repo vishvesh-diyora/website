@@ -108,7 +108,7 @@
           "tertiaryLayout": "list",
           "variant": 2
         },
-        "addToCartEnabled": true
+        "addToCartEnabled": false
       }
     },
     {
