@@ -1,0 +1,456 @@
+{
+  "type": 2,
+  "templateType": 2,
+  "name": "DLANODCAM",
+  "subname": "Japanese",
+  "description": "Minimal menu rows and chef specials banner.",
+  "logo": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=200&h=200&q=80",
+  "data": [
+    {
+      "seqId": 1,
+      "contentType": 1,
+      "contentData": {
+        "restaurantName": "DLANODCAM",
+        "tagline": "Wood-fired flavors, modern comfort",
+        "banners": [
+          {
+            "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&auto=format&fit=crop&q=80"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200&auto=format&fit=crop&q=80"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1200&auto=format&fit=crop&q=80"
+          }
+        ],
+        "offers": [
+          {
+            "label": "20% Off First Order",
+            "code": "EMBER20"
+          }
+        ],
+        "email": "hello@emberandoak.com",
+        "address": "248 Valencia St, San Francisco, CA 94103",
+        "phone": "+1 (415) 555-0199",
+        "whatsapp": "+14155550199",
+        "currency": "$",
+        "socialLinks": [
+          {
+            "platform": "Instagram",
+            "url": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "platform": "Facebook",
+            "url": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "platform": "Twitter (X)",
+            "url": "https://twitter.com",
+            "icon": "twitter"
+          },
+          {
+            "platform": "LinkedIn",
+            "url": "https://linkedin.com",
+            "icon": "linkedin"
+          }
+        ],
+        "reels": [
+          {
+            "tag": "#ChefPick",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+            "productName": "Charred Octopus"
+          },
+          {
+            "tag": "#WoodFired",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+            "productName": "Oak-Fired Ribeye"
+          },
+          {
+            "tag": "#Fresh",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+            "productName": "Heirloom Tomato Salad"
+          },
+          {
+            "tag": "#Seafood",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+            "productName": "Pan-Seared Salmon"
+          },
+          {
+            "tag": "#Dessert",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+            "productName": "Burnt Basque Cheesecake"
+          },
+          {
+            "tag": "#Cocktails",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+            "productName": "Smoked Old Fashioned"
+          }
+        ],
+        "theme": {
+          "primary": "#0EA5E9",
+          "secondary": "#334155",
+          "accent": "#06B6D4",
+          "background": "#F8FAFC",
+          "surface": "#FFFFFF",
+          "text": "#0F172A",
+          "layout": "centered",
+          "radius": 0,
+          "fontScale": 1.05,
+          "spacing": 20,
+          "heroStyle": "center",
+          "cardStyle": "bordered",
+          "navStyle": "sidebar",
+          "footerStyle": "columns",
+          "animation": "slideLeft",
+          "secondaryLayout": "chips",
+          "tertiaryLayout": "list",
+          "variant": 2
+        },
+        "addToCartEnabled": true
+      }
+    },
+    {
+      "seqId": 2,
+      "contentType": 2,
+      "contentData": {
+        "categories": [
+          {
+            "name": "Starters",
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Mains",
+            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Seafood",
+            "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Salads",
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Wood-Fired",
+            "image": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Brunch",
+            "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Sides",
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Desserts",
+            "image": "https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Drinks",
+            "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400&auto=format&fit=crop&q=80"
+          },
+          {
+            "name": "Kids",
+            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&auto=format&fit=crop&q=80"
+          }
+        ],
+        "theme": {
+          "primary": "#0EA5E9",
+          "secondary": "#334155",
+          "accent": "#06B6D4",
+          "background": "#F8FAFC",
+          "surface": "#FFFFFF",
+          "text": "#0F172A",
+          "layout": "centered",
+          "radius": 0,
+          "fontScale": 1.05,
+          "spacing": 20,
+          "heroStyle": "center",
+          "cardStyle": "bordered",
+          "navStyle": "sidebar",
+          "footerStyle": "columns",
+          "animation": "slideLeft",
+          "secondaryLayout": "chips",
+          "tertiaryLayout": "list",
+          "variant": 2
+        }
+      }
+    },
+    {
+      "seqId": 3,
+      "contentType": 3,
+      "contentData": {
+        "menuItems": [
+          {
+            "name": "Charred Octopus",
+            "category": "Starters",
+            "price": 20,
+            "discount": 10,
+            "description": "Smoked paprika, lemon oil, herbs",
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "bestSeller": true,
+            "videoUrl": "https://drive.google.com/file/d/1-l6Duhu-4b0nbbLCZfg0wE_75FExPbwr/view?usp=drive_link"
+          },
+          {
+            "name": "Crispy Calamari",
+            "category": "Starters",
+            "price": 16,
+            "discount": 8,
+            "description": "Lemon aioli, pickled peppers",
+            "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Heirloom Tomato Salad",
+            "category": "Salads",
+            "price": 14,
+            "discount": 0,
+            "description": "Burrata, basil oil, aged balsamic",
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "bestSeller": true,
+            "videoUrl": "https://drive.google.com/file/d/1K3-B5BEwXrxh4-brDQPs8QoRnrE--sGD/view?usp=drive_link"
+          },
+          {
+            "name": "Oak-Fired Ribeye",
+            "category": "Wood-Fired",
+            "price": 48,
+            "discount": 12,
+            "description": "Garlic butter, roasted roots",
+            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "bestSeller": true,
+            "videoUrl": "https://drive.google.com/file/d/1LQZz6pS85VcKItHBr0Euobq5mxqAJltw/view?usp=drive_link"
+          },
+          {
+            "name": "Pan-Seared Salmon",
+            "category": "Seafood",
+            "price": 34,
+            "discount": 10,
+            "description": "Citrus beurre blanc, asparagus",
+            "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "videoUrl": "https://drive.google.com/file/d/1UMuafNfOqAqB65xYg8HCCQQyUypek1sO/view?usp=drive_link"
+          },
+          {
+            "name": "Wild Mushroom Risotto",
+            "category": "Mains",
+            "price": 28,
+            "discount": 5,
+            "description": "Porcini, parmesan, truffle finish",
+            "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Burnt Basque Cheesecake",
+            "category": "Desserts",
+            "price": 14,
+            "discount": 14,
+            "description": "Seasonal berry compote",
+            "image": "https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=800&auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "bestSeller": true,
+            "videoUrl": "https://drive.google.com/file/d/1-l6Duhu-4b0nbbLCZfg0wE_75FExPbwr/view?usp=drive_link"
+          },
+          {
+            "name": "Dark Chocolate Tart",
+            "category": "Desserts",
+            "price": 12,
+            "discount": 0,
+            "description": "Sea salt, cocoa nib crumble",
+            "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Smoked Old Fashioned",
+            "category": "Drinks",
+            "price": 16,
+            "discount": 0,
+            "description": "Bourbon, bitters, orange peel",
+            "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "videoUrl": "https://drive.google.com/file/d/1LQZz6pS85VcKItHBr0Euobq5mxqAJltw/view?usp=drive_link"
+          },
+          {
+            "name": "Sparkling Yuzu Spritz",
+            "category": "Drinks",
+            "price": 13,
+            "discount": 0,
+            "description": "Yuzu, prosecco, mint",
+            "image": "https://images.unsplash.com/photo-1546171753-97d7676e4602?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1546171753-97d7676e4602?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Cold Brew Tonic",
+            "category": "Drinks",
+            "price": 7,
+            "discount": 0,
+            "description": "House cold brew, tonic, citrus",
+            "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Shakshuka Brunch Plate",
+            "category": "Brunch",
+            "price": 18,
+            "discount": 5,
+            "description": "Eggs, spiced tomato stew, grilled bread",
+            "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false,
+            "bestSeller": true
+          },
+          {
+            "name": "Avocado Toast",
+            "category": "Brunch",
+            "price": 15,
+            "discount": 0,
+            "description": "Sourdough, chili flakes, microgreens",
+            "image": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Herb-Crusted Lamb Chops",
+            "category": "Mains",
+            "price": 42,
+            "discount": 8,
+            "description": "Mint gremolata, charred lemon",
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Truffle Parmesan Fries",
+            "category": "Sides",
+            "price": 11,
+            "discount": 0,
+            "description": "Hand-cut, truffle oil, parmesan",
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Wood-Fired Margherita",
+            "category": "Wood-Fired",
+            "price": 19,
+            "discount": 0,
+            "description": "San Marzano, fresh mozzarella, basil",
+            "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Grilled Fish Tacos",
+            "category": "Seafood",
+            "price": 17,
+            "discount": 0,
+            "description": "Slaw, lime crema, corn tortillas",
+            "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Kids Mac & Cheese",
+            "category": "Kids",
+            "price": 10,
+            "discount": 0,
+            "description": "Three-cheese blend, buttered broccoli",
+            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          },
+          {
+            "name": "Mini Chicken Sliders",
+            "category": "Kids",
+            "price": 12,
+            "discount": 0,
+            "description": "Two sliders, apple slices",
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=80",
+            "images": [
+              "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=80"
+            ],
+            "spicy": false
+          }
+        ],
+        "theme": {
+          "primary": "#0EA5E9",
+          "secondary": "#334155",
+          "accent": "#06B6D4",
+          "background": "#F8FAFC",
+          "surface": "#FFFFFF",
+          "text": "#0F172A",
+          "layout": "centered",
+          "radius": 0,
+          "fontScale": 1.05,
+          "spacing": 20,
+          "heroStyle": "center",
+          "cardStyle": "bordered",
+          "navStyle": "sidebar",
+          "footerStyle": "columns",
+          "animation": "slideLeft",
+          "secondaryLayout": "chips",
+          "tertiaryLayout": "list",
+          "variant": 2
+        }
+      }
+    }
+  ],
+  "updatedAt": "2027-01-01T15:37:04.012"
+}
